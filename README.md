@@ -152,3 +152,5 @@ Yap is open-source software, but the Yap name, logo, icon, and brand assets are 
 - **Silero** for great lightweight VAD
 - **Tauri** team for the excellent Rust-based app framework
 - **Community contributors** helping make Yap better
+
+demo
